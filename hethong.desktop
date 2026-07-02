@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=MonitorHeThong
+Exec=/home/nhom1/run_hethong.sh
+StartupNotify=false
+Terminal=false
+
